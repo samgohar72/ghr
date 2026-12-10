@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { ArrowRight, Building2, Home, TrendingUp } from 'lucide-react'
+import { testimonials } from '@/lib/testimonials'
 
 export default function HomePage() {
   return (
@@ -92,52 +93,33 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Start Here */}
-      <section className="bg-brand-black py-20 md:py-32">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-4 text-center">
-            How Can We Help?
-          </h2>
-          <p className="text-xl text-brand-silver mb-16 text-center max-w-2xl mx-auto">
-            Select the area that best matches your needs and we will direct you to the right team.
-          </p>
-          <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
-            {[
-              {
-                prompt: 'Construction & Renovation',
-                detail: 'Tell us about your project and property.',
-                href: '/construction/contact',
-                cta: 'Contact Construction',
-              },
-              {
-                prompt: 'Property Management',
-                detail: 'Tell us about your property and your objectives.',
-                href: '/management/contact',
-                cta: 'Contact Management',
-              },
-              {
-                prompt: 'Acquisitions',
-                detail: 'Submit a property for our consideration. All submissions are kept confidential.',
-                href: '/equities/submit',
-                cta: 'Contact Equities',
-              },
-            ].map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="group border-2 border-brand-silver-dark p-8 hover:border-brand-white transition-colors flex flex-col"
-              >
-                <h3 className="text-2xl font-bold text-brand-white mb-3">{item.prompt}</h3>
-                <p className="text-brand-silver mb-8 flex-1">{item.detail}</p>
-                <span className="inline-flex items-center text-brand-white font-medium">
-                  {item.cta}
-                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </span>
-              </Link>
-            ))}
+      {/* Testimonials (shown only when real quotes are added in lib/testimonials.ts) */}
+      {testimonials.length > 0 && (
+        <section className="bg-brand-black py-20 md:py-32">
+          <div className="container mx-auto px-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-16 text-center">
+              What Our Clients Say
+            </h2>
+            <div
+              className={`grid gap-12 max-w-6xl mx-auto ${
+                testimonials.length === 1 ? 'md:grid-cols-1 max-w-3xl' : 'md:grid-cols-2'
+              }`}
+            >
+              {testimonials.map((t, i) => (
+                <figure key={i} className="border-l-4 border-brand-white pl-8">
+                  <blockquote className="text-xl text-brand-white mb-6 leading-relaxed">
+                    &ldquo;{t.quote}&rdquo;
+                  </blockquote>
+                  <figcaption className="text-brand-silver font-medium">
+                    {t.name}
+                    {t.detail ? `, ${t.detail}` : ''}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </main>
   )
 }
