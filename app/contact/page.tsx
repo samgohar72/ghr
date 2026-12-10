@@ -9,7 +9,7 @@ export default function GroupContact() {
         <div className="container mx-auto px-4">
           <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">Contact Us</h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Get in touch with GHR Group.
+            Whether you're building, renting, managing or investing, we'd like to hear from you.
           </p>
         </div>
       </section>
@@ -18,8 +18,8 @@ export default function GroupContact() {
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-brand-black mb-2">Send Us a Message</h2>
-            <p className="text-brand-silver-dark mb-8">Fill out the form and we will respond as soon as possible.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-brand-black mb-2">Write to Us</h2>
+            <p className="text-brand-silver-dark mb-8">Leave your details and a few lines about what you need. We'll reply as soon as we can.</p>
             <ContactForm division="group" />
           </div>
         </div>

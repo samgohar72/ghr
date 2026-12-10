@@ -49,7 +49,7 @@ export default function ContactForm({ division }: { division: Division }) {
       <div role="status" className="border-l-4 border-brand-black pl-8 py-4">
         <h3 className="text-2xl md:text-3xl font-bold text-brand-black mb-2">Thank you.</h3>
         <p className="text-brand-silver-dark">
-          Your message has been sent. We will get back to you shortly.
+          We got your message and will get back to you soon.
         </p>
         <button
           type="button"

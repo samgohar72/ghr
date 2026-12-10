@@ -26,16 +26,16 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {/* GHR Construction */}
             <Link href="/construction" className="group">
-              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-gray-50 transition-colors">
+              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-[#EDE8DF] transition-colors">
                 <Building2 className="w-12 h-12 text-brand-black mb-6" />
                 <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-4">
                   GHR Construction
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  Residential & commercial construction. Home renovations.
+                  New homes, commercial buildings and renovations across New Jersey.
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Explore</span>
+                  <span className="mr-2">Visit</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -43,16 +43,16 @@ export default function HomePage() {
 
             {/* GHR Management */}
             <Link href="/management" className="group">
-              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-gray-50 transition-colors">
+              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-[#EDE8DF] transition-colors">
                 <Home className="w-12 h-12 text-brand-black mb-6" />
                 <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-4">
                   GHR Management
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  Full-service property management.
+                  Day-to-day management for property owners, and a responsive landlord for tenants.
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Explore</span>
+                  <span className="mr-2">Visit</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -60,16 +60,16 @@ export default function HomePage() {
 
             {/* GHR Equities */}
             <Link href="/equities" className="group">
-              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-gray-50 transition-colors">
+              <div className="border-t-4 border-brand-black p-8 md:p-12 hover:bg-[#EDE8DF] transition-colors">
                 <TrendingUp className="w-12 h-12 text-brand-black mb-6" />
                 <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-4">
                   GHR Equities
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  Real estate investment. Submit a deal.
+                  We buy and improve commercial and multi-family property. Have one to show us?
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Explore</span>
+                  <span className="mr-2">Visit</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -86,7 +86,7 @@ export default function HomePage() {
               About GHR Group
             </h2>
             <p className="text-lg text-brand-silver-dark leading-relaxed">
-              GHR Group is a diversified real estate and construction group committed to delivering exceptional results across multiple sectors. Through our three specialized divisions, we provide comprehensive solutions for building, managing, and investing in real estate. Our integrated approach allows us to serve clients at every stage of the property lifecycle.
+              GHR Group is a New Jersey real estate and construction company with three arms: we build, we manage, and we invest. Keeping all three under one roof means a property can move from the first plans to long-term ownership without being handed off to strangers along the way.
             </p>
           </div>
         </div>
@@ -100,27 +100,27 @@ export default function HomePage() {
               <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
                 <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
               </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Integrity</h3>
-              <p className="text-brand-silver-dark">
-                We build lasting relationships through honest communication and ethical business practices.
+              <h3 className="text-2xl font-bold text-brand-white mb-4">Straight answers</h3>
+              <p className="text-brand-silver">
+                We tell you what we think, including when the news isn't what you hoped for.
               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
                 <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
               </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Excellence</h3>
-              <p className="text-brand-silver-dark">
-                We pursue the highest standards in every project, from concept to completion.
+              <h3 className="text-2xl font-bold text-brand-white mb-4">Careful work</h3>
+              <p className="text-brand-silver">
+                Details matter on a job site and in a spreadsheet. We check our own work before anyone else has to.
               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
                 <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
               </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Growth</h3>
-              <p className="text-brand-silver-dark">
-                We create value for our clients, partners, and communities through strategic innovation.
+              <h3 className="text-2xl font-bold text-brand-white mb-4">The long view</h3>
+              <p className="text-brand-silver">
+                We would rather build something that lasts and keep the relationship than chase a quick win.
               </p>
             </div>
           </div>

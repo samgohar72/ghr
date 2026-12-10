@@ -9,23 +9,23 @@ export default function ManagementOwners() {
   const faqs = [
     {
       question: 'What are your management fees?',
-      answer: 'Our fees vary based on property type and services required. We offer competitive rates and transparent pricing with no hidden costs. Contact us for a custom quote.'
+      answer: 'It depends on the type of property and what you want us to handle. We’ll give you a price in writing before you commit, so there’s nothing hiding in the fine print.'
     },
     {
       question: 'How do you screen tenants?',
-      answer: 'We conduct comprehensive background checks including credit history, employment verification, rental history, and criminal background checks to ensure quality tenants.'
+      answer: 'We check credit, employment, rental history and criminal background, and we call previous landlords.'
     },
     {
       question: 'When do I receive my rental income?',
-      answer: 'Owner distributions are typically made by the 10th of each month, after rent is collected and any property expenses are deducted.'
+      answer: 'Once rent comes in and expenses are paid, the balance goes to you each month. We’ll confirm the exact schedule when we set up your account.'
     },
     {
       question: 'Can I still access my property?',
-      answer: 'Yes, as the owner, you can access your property with reasonable notice to tenants. We coordinate access to ensure tenant rights are respected.'
+      answer: 'Yes. It’s your property. Because tenants live there, we give them proper notice first, and we’ll help arrange it.'
     },
     {
-      question: 'What happens if a tenant doesn\'t pay rent?',
-      answer: 'We have strict enforcement procedures including late fees, notices, and eviction processes when necessary. We handle all legal proceedings on your behalf.'
+      question: 'What happens if a tenant doesn’t pay rent?',
+      answer: 'We follow up quickly, put things in writing and work with the tenant first. If it comes to formal action, we handle the process for you.'
     },
   ]
 
@@ -35,10 +35,10 @@ export default function ManagementOwners() {
       <section className="bg-brand-black py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
-            Property Owner Portal
+            For Property Owners
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Everything you need to track and manage your investment properties.
+            What you can expect from us as the owner.
           </p>
         </div>
       </section>
@@ -47,31 +47,31 @@ export default function ManagementOwners() {
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-16 text-center">
-            Portal Features
+            What You'll Get
           </h2>
           <div className="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
             <div className="border-l-4 border-brand-black pl-8">
-              <h3 className="text-2xl font-bold text-brand-black mb-4">Real-Time Reporting</h3>
+              <h3 className="text-2xl font-bold text-brand-black mb-4">Clear Reporting</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                Access up-to-date financial reports, occupancy status, and property performance metrics 24/7 through our secure owner portal.
+                You can see how each property is doing: what's occupied, what came in and what went out.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
-              <h3 className="text-2xl font-bold text-brand-black mb-4">24/7 Maintenance Tracking</h3>
+              <h3 className="text-2xl font-bold text-brand-black mb-4">Maintenance Updates</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                View all maintenance requests, work orders, and their status in real time. Complete transparency on property upkeep.
+                You'll know what needs fixing, who is handling it and what it cost. No surprises on the statement.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
               <h3 className="text-2xl font-bold text-brand-black mb-4">Monthly Statements</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                Detailed monthly financial statements showing income, expenses, and net cash flow for each property.
+                A monthly statement for each property showing income, expenses and what's left over.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
-              <h3 className="text-2xl font-bold text-brand-black mb-4">Year-End Tax Docs</h3>
+              <h3 className="text-2xl font-bold text-brand-black mb-4">Year-End Paperwork</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                Comprehensive year-end documentation for tax purposes, delivered in January for easy filing.
+                Everything your accountant will ask for at tax time, gathered in one place.
               </p>
             </div>
           </div>

@@ -1,24 +1,22 @@
 'use client'
 
 export default function ManagementServices() {
-  const tiers = ['Basic', 'Standard', 'Premium']
-
   const services = [
     {
       title: 'Residential Management',
-      description: 'Complete property management for single-family homes, condos, and small multi-family properties. We handle everything from tenant placement to ongoing maintenance.',
+      description: 'For single-family homes, condos and small multi-family buildings. We find the tenants, collect the rent and deal with the repairs, so you don’t have to.',
       features: [
         'Tenant screening and placement',
         'Lease preparation and renewal',
         'Rent collection and accounting',
         'Property inspections',
         'Maintenance coordination',
-        '24/7 tenant support',
+        'Support for tenants when they need it',
       ],
     },
     {
       title: 'Commercial Management',
-      description: 'Professional management services for retail spaces, office buildings, and mixed-use properties. Maximize occupancy and property value.',
+      description: 'For retail, office and mixed-use buildings. The goal is simple: keep the space full, keep the tenants happy and protect what the building is worth.',
       features: [
         'Tenant acquisition and retention',
         'Commercial lease administration',
@@ -30,10 +28,10 @@ export default function ManagementServices() {
     },
     {
       title: 'Short-Term / Vacation Rental',
-      description: 'Specialized management for short-term and vacation rental properties. Optimize bookings, pricing, and guest experiences.',
+      description: 'Short-term rentals run on good reviews and quick turnarounds. We handle the bookings, the guests and the cleaning schedule.',
       features: [
         'Listing optimization',
-        'Dynamic pricing strategy',
+        'Pricing that follows demand',
         'Guest communication',
         'Turnover and cleaning coordination',
         'Review management',
@@ -42,7 +40,7 @@ export default function ManagementServices() {
     },
     {
       title: 'HOA Management',
-      description: 'Comprehensive homeowners association management services for residential communities, condominiums, and mixed-use developments.',
+      description: 'Support for the boards of residential communities, condominiums and mixed-use developments, from the budget to the board meeting.',
       features: [
         'Board meeting coordination',
         'Budget preparation and management',
@@ -63,7 +61,7 @@ export default function ManagementServices() {
             Management Services
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Tailored property management solutions for every type of investment.
+            Management for homes, commercial buildings, short-term rentals and associations.
           </p>
         </div>
       </section>
@@ -97,28 +95,6 @@ export default function ManagementServices() {
                     </span>
                   </div>
                 ))}
-              </div>
-              {/* Service Tiers */}
-              <div className="mt-12">
-                <p className={`text-sm font-medium mb-4 ${
-                  idx % 2 === 0 ? 'text-brand-silver-dark' : 'text-brand-silver'
-                }`}>
-                  Available in:
-                </p>
-                <div className="flex gap-3">
-                  {tiers.map((tier) => (
-                    <span
-                      key={tier}
-                      className={`px-4 py-2 border text-sm font-medium ${
-                        idx % 2 === 0
-                          ? 'border-brand-silver-light text-brand-black'
-                          : 'border-brand-silver text-brand-white'
-                      }`}
-                    >
-                      {tier}
-                    </span>
-                  ))}
-                </div>
               </div>
             </div>
           </div>

@@ -7,19 +7,19 @@ export default function ConstructionServices() {
     {
       number: '01',
       title: 'Residential Construction',
-      description: 'We specialize in building custom homes that reflect your unique lifestyle and preferences. From initial concept through final walkthrough, our team manages every detail of your residential construction project.',
+      description: 'We build custom homes around the way you live. From the first sketch to the final walkthrough, one team stays with your project and answers your calls.',
       offerings: [
         'Custom new home construction',
         'Single-family and multi-family homes',
         'Foundation to finish carpentry',
-        'Energy-efficient building practices',
-        'Quality materials and craftsmanship',
+        'Energy-efficient building methods',
+        'Good materials and careful craftsmanship',
       ],
     },
     {
       number: '02',
       title: 'Commercial Construction',
-      description: 'Our commercial construction services deliver functional, attractive spaces for businesses of all sizes. We understand the importance of timelines and budgets in commercial projects.',
+      description: 'Commercial work lives and dies by the schedule and the budget, so we plan around both from day one. We build spaces that work for the business that will use them.',
       offerings: [
         'Office buildings and retail spaces',
         'Multi-tenant commercial properties',
@@ -31,7 +31,7 @@ export default function ConstructionServices() {
     {
       number: '03',
       title: 'Renovations & Remodeling',
-      description: 'Transform your existing space with our comprehensive renovation services. Whether it\'s a single room or a whole-house remodel, we bring fresh life to your property.',
+      description: 'Whether it\'s one room or the whole house, we\'ll tell you honestly what the work involves, what it will cost, and how long you\'ll be living around it.',
       offerings: [
         'Kitchen and bathroom remodels',
         'Basement finishing',
@@ -43,25 +43,25 @@ export default function ConstructionServices() {
     {
       number: '04',
       title: 'Design-Build Projects',
-      description: 'Streamline your construction project with our integrated design-build approach. One team, one contract, seamless execution from concept to completion.',
+      description: 'Design and construction under one roof. You deal with one team and one contract, and the people drawing the plans are in the same conversation as the people building them.',
       offerings: [
         'Collaborative design process',
-        'Value engineering',
-        'Single point of accountability',
+        'Value engineering to keep costs in check',
+        'One team accountable for the result',
         'Faster project delivery',
-        'Cost transparency',
+        'Clear, itemized costs',
       ],
     },
     {
       number: '05',
       title: 'Project Management',
-      description: 'Keep your project on schedule and on budget with dedicated construction project management. We coordinate trades, vendors, and timelines so you have a single point of contact from planning through closeout.',
+      description: 'If you already have plans or a contractor, we can run the project for you. We coordinate the trades, watch the budget and the schedule, and give you one person to call.',
       offerings: [
         'Owner\'s representation',
         'Budgeting, scheduling, and cost control',
         'Contractor and subcontractor coordination',
         'Permitting and inspection oversight',
-        'Regular progress reporting and site oversight',
+        'Regular progress updates and site visits',
       ],
     },
   ]
@@ -75,7 +75,7 @@ export default function ConstructionServices() {
             Our Services
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Comprehensive construction solutions tailored to your needs.
+            What we build, and how we work.
           </p>
         </div>
       </section>

@@ -20,15 +20,15 @@ module.exports = {
       colors: {
         brand: {
           black: '#0A0A0A',
-          white: '#FFFFFF',
-          silver: '#A8A8A8',
-          'silver-light': '#D4D4D4',
-          'silver-dark': '#707070',
+          white: '#F6F3EE',
+          silver: '#A9A49B',
+          'silver-light': '#D9D4CA',
+          'silver-dark': '#6B665D',
         },
-        border: '#D4D4D4',
-        input: '#D4D4D4',
+        border: '#D9D4CA',
+        input: '#D9D4CA',
         ring: '#0A0A0A',
-        background: '#FFFFFF',
+        background: '#F6F3EE',
         foreground: '#0A0A0A',
         primary: {
           DEFAULT: '#0A0A0A',
