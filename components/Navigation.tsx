@@ -24,7 +24,6 @@ export default function Navigation() {
       return [
         { href: '/construction', label: 'Home' },
         { href: '/construction/services', label: 'Services' },
-        { href: '/construction/about', label: 'About' },
         { href: '/construction/contact', label: 'Contact & Inquiries' },
       ]
     }
@@ -47,6 +46,7 @@ export default function Navigation() {
     }
     return [
       { href: '/', label: 'Home' },
+      { href: '/about', label: 'About' },
       ...divisionLinks,
       { href: '/contact', label: 'Contact' },
     ]

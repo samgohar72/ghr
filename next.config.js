@@ -1,4 +1,9 @@
 const nextConfig = {
+  async redirects() {
+    return [
+      { source: '/construction/about', destination: '/about', permanent: true },
+    ]
+  },
   images: {
     unoptimized: true,
   },
