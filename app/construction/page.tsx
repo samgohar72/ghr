@@ -13,7 +13,7 @@ export default function ConstructionHome() {
             <img
               src="https://customer-assets-lqy194kg.emergentagent.net/job_ghr-multi-brand/artifacts/f75238abfe62d5b2_Gemini_Generated_Image_r08nhbr08nhbr08n.png"
               alt="GHR Construction"
-              className="w-56 sm:w-72 md:w-96 -ml-6 md:-ml-10 mb-8 md:mb-12"
+              className="w-56 sm:w-72 md:w-96 -ml-6 md:-ml-10 mb-8 md:mb-12 animate-logo-fade-in motion-reduce:animate-none"
             />
             <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
               Built to Last.
