@@ -12,7 +12,7 @@ export default function HomePage() {
           <img
             src="https://customer-assets-lqy194kg.emergentagent.net/job_ghr-multi-brand/artifacts/5c38c3d14c859720_Gemini_Generated_Image_hzk4oshzk4oshzk4.png"
             alt="GHR Group"
-            className="w-56 sm:w-72 md:w-96 mx-auto mb-8 md:mb-12 drop-shadow-logo animate-logo-fade-in motion-reduce:animate-none"
+            className="w-56 sm:w-72 md:w-96 mx-auto mb-8 md:mb-12 animate-logo-fade-in motion-reduce:animate-none"
           />
           <p className="text-2xl md:text-3xl text-brand-silver">
             Building. Managing. Growing.

@@ -55,10 +55,6 @@ module.exports = {
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
       },
-      dropShadow: {
-        logo: '0 6px 18px rgba(0, 0, 0, 0.95)',
-        'logo-sm': '0 3px 8px rgba(0, 0, 0, 0.95)',
-      },
       keyframes: {
         'accordion-down': {
           from: { height: '0' },
