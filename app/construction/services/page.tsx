@@ -52,6 +52,18 @@ export default function ConstructionServices() {
         'Cost transparency',
       ],
     },
+    {
+      number: '05',
+      title: 'Project Management',
+      description: 'Keep your project on schedule and on budget with dedicated construction project management. We coordinate trades, vendors, and timelines so you have a single point of contact from planning through closeout.',
+      offerings: [
+        'Owner\'s representation',
+        'Budgeting, scheduling, and cost control',
+        'Contractor and subcontractor coordination',
+        'Permitting and inspection oversight',
+        'Regular progress reporting and site oversight',
+      ],
+    },
   ]
 
   return (
