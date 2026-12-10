@@ -18,7 +18,7 @@ export default function ConstructionHome() {
             <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
               Construction Built on
               <br />
-              Craftsmanship and Trust.
+              Craftsmanship.
             </h1>
             <p className="text-xl md:text-2xl text-brand-silver mb-12">
               Residential and commercial construction services throughout New Jersey, including new construction, renovations and design-build.
