@@ -57,7 +57,7 @@ export default function Navigation() {
 
   return (
     <>
-      <nav className="sticky top-0 z-50 bg-brand-black border-b border-brand-silver-light">
+      <nav className="sticky top-0 z-50 bg-[#0A0A0A] border-b border-brand-silver-light">
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16">
             <Link href="/" className="text-brand-white font-bold text-xl flex items-center">
