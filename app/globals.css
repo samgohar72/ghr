@@ -26,6 +26,6 @@
 /* Subtle elongated horizontal honeycomb texture on every black surface (monochrome, no gradients) */
 .bg-brand-black {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='214.64' height='60' viewBox='0 0 214.64 60'%3E%3Cg fill='none' stroke='%23FFFFFF' stroke-opacity='0.075' stroke-width='1.2'%3E%3Cpath d='M17.32 0 L0 30 L17.32 60'/%3E%3Cpath d='M107.32 0 L124.64 30 L107.32 60'/%3E%3Cpath d='M17.32 0 H107.32 M17.32 60 H107.32 M124.64 30 H214.64'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 172px 48px;
+  background-size: 130px 36.3px;
   background-position: center top;
 }
