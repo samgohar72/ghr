@@ -35,7 +35,7 @@ export default function EquitiesHome() {
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-16 text-center">
-            What We Buy
+            Our Criteria
           </h2>
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             <div className="border border-brand-silver-light p-8">

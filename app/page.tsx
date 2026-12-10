@@ -92,37 +92,49 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Three Pillars */}
+      {/* Start Here */}
       <section className="bg-brand-black py-20 md:py-32">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-12 max-w-7xl mx-auto">
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
-                <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
-              </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Straight answers</h3>
-              <p className="text-brand-silver">
-                We tell you what we think, including when the news isn't what you hoped for.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
-                <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
-              </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Careful work</h3>
-              <p className="text-brand-silver">
-                Details matter on a job site and in a spreadsheet. We check our own work before anyone else has to.
-              </p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 mx-auto mb-6 border-2 border-brand-white rounded-sm flex items-center justify-center">
-                <div className="w-8 h-8 bg-brand-white rounded-sm"></div>
-              </div>
-              <h3 className="text-2xl font-bold text-brand-white mb-4">The long view</h3>
-              <p className="text-brand-silver">
-                We would rather build something that lasts and keep the relationship than chase a quick win.
-              </p>
-            </div>
+          <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-4 text-center">
+            Where would you like to start?
+          </h2>
+          <p className="text-xl text-brand-silver mb-16 text-center max-w-2xl mx-auto">
+            Pick the one that sounds like you, and we&apos;ll take it from there.
+          </p>
+          <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            {[
+              {
+                prompt: 'I want to build or renovate',
+                detail: 'Tell us about the project and the property.',
+                href: '/construction/contact',
+                cta: 'Talk to Construction',
+              },
+              {
+                prompt: 'I need a property managed',
+                detail: 'Tell us what you own and what you want from it.',
+                href: '/management/contact',
+                cta: 'Talk to Management',
+              },
+              {
+                prompt: 'I have a deal to show you',
+                detail: 'Send the address and the basics. We keep it confidential.',
+                href: '/equities/submit',
+                cta: 'Talk to Equities',
+              },
+            ].map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="group border-2 border-brand-silver-dark p-8 hover:border-brand-white transition-colors flex flex-col"
+              >
+                <h3 className="text-2xl font-bold text-brand-white mb-3">{item.prompt}</h3>
+                <p className="text-brand-silver mb-8 flex-1">{item.detail}</p>
+                <span className="inline-flex items-center text-brand-white font-medium">
+                  {item.cta}
+                  <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
