@@ -79,20 +79,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Section */}
-      <section className="bg-brand-white py-20 md:py-32">
-        <div className="container mx-auto px-4">
-          <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-8">
-              About GHR Group
-            </h2>
-            <p className="text-lg text-brand-silver-dark leading-relaxed">
-              GHR Group is a New Jersey real estate and construction company with three divisions: construction, property management and real estate investment. Operating all three together allows a property to move from planning and construction through management and long-term ownership with a single, accountable team.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Testimonials (shown only when real quotes are added in lib/testimonials.ts) */}
       {testimonials.length > 0 && (
         <section className="bg-brand-black py-20 md:py-32">
