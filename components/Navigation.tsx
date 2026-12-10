@@ -39,7 +39,10 @@ export default function Navigation() {
         { href: '/equities/contact', label: 'Contact' },
       ]
     }
-    return []
+    return [
+      { href: '/', label: 'Home' },
+      { href: '/contact', label: 'Contact' },
+    ]
   }
 
   const navLinks = getNavLinks()

@@ -1,5 +1,7 @@
 'use client'
 
+import ContactForm from '@/components/ContactForm'
+
 export default function EquitiesContact() {
   return (
     <main className="min-h-screen">
@@ -39,6 +41,17 @@ export default function EquitiesContact() {
                 </a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Form */}
+      <section className="bg-brand-black py-20 md:py-32">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto bg-brand-white p-6 md:p-12 rounded-sm">
+            <h2 className="text-3xl md:text-4xl font-bold text-brand-black mb-2">Send Us a Message</h2>
+            <p className="text-brand-silver-dark mb-8">Fill out the form and we will respond as soon as possible.</p>
+            <ContactForm division="equities" />
           </div>
         </div>
       </section>
