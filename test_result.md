@@ -151,3 +151,11 @@ agent_communication:
 agent_communication:
     -agent: "testing"
     -message: "Verified route.ts line 73 = 'GHR Website <contact@ghrgrp.com>'. ONE POST /api/contact (group, Sender Test 2) -> HTTP 502 (Cloudflare edge page wrapping app's 502). nextjs.out.log at same time (15:19:13 UTC): Resend send failed: { message: 'The ghrgrp.com domain is not verified. Please, add and verify your domain on https://resend.com/domains', name: 'validation_error', statusCode: 403 }. So the domain is NOT verified for the RESEND_API_KEY in use (or verification not complete / key belongs to a different Resend account/team). No code modified. Only 1 request sent."
+
+agent_communication:
+    -agent: "main"
+    -message: "Bug reported on live Vercel site: 'Email service is not configured'. Added GET /api/contact diagnostic ({configured:boolean, environment, resendVariablesSeen:[names only]}) and getApiKey() that trims/unquotes RESEND_API_KEY and accepts aliases RESEND_KEY/RESEND_API_TOKEN/RESEND_TOKEN. Please verify GET returns configured:true locally and never exposes the key value; verify POST valid still returns 201 (ONE real send max), and invalid -> 400."
+
+agent_communication:
+    -agent: "testing"
+    -message: "Config-change retest (no code modified): GET /api/contact -> 200 {configured:true, environment:'development', resendVariablesSeen:['RESEND_API_KEY','npm_package_dependencies_resend']}; key value NOT present in body (compared against the running process env value; names only). POST valid (management) -> 201 {ok:true} (1 real email). 'short' message -> 400. Non-JSON body -> 400. nextjs log: no errors, except expected warning 'Sender domain not verified for this Resend key; using fallback sender' (ghrgrp.com still unverified in this Resend account; fallback onboarding@resend.dev delivered OK). Note: onboarding@resend.dev can only deliver to the Resend account owner's email unless domain verified."

@@ -24,6 +24,25 @@ function rateLimited(ip: string) {
   return recent.length > MAX_HITS
 }
 
+// Accept the standard name plus common aliases (e.g. set by Vercel integrations)
+const KEY_NAMES = ['RESEND_API_KEY', 'RESEND_KEY', 'RESEND_API_TOKEN', 'RESEND_TOKEN']
+function getApiKey() {
+  for (const n of KEY_NAMES) {
+    const v = (process.env[n] || '').trim().replace(/^["']|["']$/g, '')
+    if (v) return v
+  }
+  return ''
+}
+
+// Safe diagnostic: reports whether the key is visible to this deployment (never the value)
+export async function GET() {
+  return NextResponse.json({
+    configured: Boolean(getApiKey()),
+    environment: process.env.VERCEL_ENV || process.env.NODE_ENV || 'unknown',
+    resendVariablesSeen: Object.keys(process.env).filter((k) => /resend/i.test(k)),
+  })
+}
+
 const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
 export async function POST(request: Request) {
@@ -64,9 +83,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Too many requests. Please try again later.' }, { status: 429 })
     }
 
-    const apiKey = process.env.RESEND_API_KEY
+    const apiKey = getApiKey()
     if (!apiKey) {
-      console.error('RESEND_API_KEY is not configured')
+      console.error('RESEND_API_KEY is not configured for environment:', process.env.VERCEL_ENV || process.env.NODE_ENV)
       return NextResponse.json({ error: 'Email service is not configured.' }, { status: 500 })
     }
 
