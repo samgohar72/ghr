@@ -139,3 +139,15 @@ test_plan:
 agent_communication:
     -agent: "main"
     -message: "Please test POST {NEXT_PUBLIC_BASE_URL}/api/contact. Do ONE real valid send (it emails the owner), then test validation 400s (missing name, bad email, short message), honeypot (returns 201 but sends nothing), and long fields. Avoid >5 requests/IP/10min for the valid path (rate limit 429 is expected behavior)."
+
+agent_communication:
+    -agent: "testing"
+    -message: "Single POST /api/contact (group, Sender Test) -> 201 {ok:true}, no Resend errors in nextjs logs. HOWEVER source /app/app/api/contact/route.ts line 73 still has fallback 'GHR Website <onboarding@resend.dev>' (reads process.env.RESEND_FROM; RESEND_FROM not set in /app/.env or the running process env; compiled .next bundle also has onboarding@resend.dev). So the ghrgrp.com sender is NOT in use; the 201 was via onboarding@resend.dev."
+
+agent_communication:
+    -agent: "main"
+    -message: "Sender default changed to 'GHR Website <contact@ghrgrp.com>' (domain ghrgrp.com now verified in Resend). Please do ONE real valid POST /api/contact (division 'group') and confirm 201; if 502, report exact Resend error from nextjs logs (e.g. domain not verified / key restricted). Rate limit 5/IP/10min."
+
+agent_communication:
+    -agent: "testing"
+    -message: "Verified route.ts line 73 = 'GHR Website <contact@ghrgrp.com>'. ONE POST /api/contact (group, Sender Test 2) -> HTTP 502 (Cloudflare edge page wrapping app's 502). nextjs.out.log at same time (15:19:13 UTC): Resend send failed: { message: 'The ghrgrp.com domain is not verified. Please, add and verify your domain on https://resend.com/domains', name: 'validation_error', statusCode: 403 }. So the domain is NOT verified for the RESEND_API_KEY in use (or verification not complete / key belongs to a different Resend account/team). No code modified. Only 1 request sent."

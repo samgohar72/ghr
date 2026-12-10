@@ -70,12 +70,11 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Email service is not configured.' }, { status: 500 })
     }
 
-    const from = process.env.RESEND_FROM || 'GHR Website <onboarding@resend.dev>'
+    const from = process.env.RESEND_FROM || 'GHR Website <contact@ghrgrp.com>'
     const to = process.env.CONTACT_RECIPIENT || 'sam@ghrgrp.com'
 
     const resend = new Resend(apiKey)
-    const { error } = await resend.emails.send({
-      from,
+    const payload = {
       to: [to],
       replyTo: email,
       subject: `[${division}] New website inquiry from ${name}`,
@@ -88,7 +87,17 @@ export async function POST(request: Request) {
         'Message:',
         message,
       ].join('\n'),
-    })
+    }
+
+    let { error } = await resend.emails.send({ from, ...payload })
+
+    // If the custom sender domain isn't verified for this API key yet,
+    // fall back to Resend's test sender so messages are never lost.
+    const FALLBACK_FROM = 'GHR Website <onboarding@resend.dev>'
+    if (error && from !== FALLBACK_FROM && /not verified|domain/i.test(error.message || '')) {
+      console.error('Sender domain not verified for this Resend key; using fallback sender:', error.message)
+      ;({ error } = await resend.emails.send({ from: FALLBACK_FROM, ...payload }))
+    }
 
     if (error) {
       console.error('Resend send failed:', error)
