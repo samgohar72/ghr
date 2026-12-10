@@ -72,69 +72,28 @@ export default function ConstructionServices() {
       {services.map((service, idx) => (
         <section
           key={idx}
-          className={`py-20 md:py-32 ${idx % 2 === 0 ? 'bg-brand-white' : 'bg-brand-black'}`}
+          className={`py-16 md:py-32 ${idx % 2 === 0 ? 'bg-brand-white' : 'bg-brand-black'}`}
         >
           <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
-              {idx % 2 === 0 ? (
-                <>
-                  <div>
-                    <div className="text-8xl font-bold text-brand-silver-light mb-6">
-                      {service.number}
-                    </div>
-                    <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-6">
-                      {service.title}
-                    </h2>
-                    <p className="text-lg text-brand-silver-dark mb-8 leading-relaxed">
-                      {service.description}
-                    </p>
-                    <ul className="space-y-3">
-                      {service.offerings.map((offering, i) => (
-                        <li key={i} className="flex items-start">
-                          <CheckCircle2 className="w-5 h-5 text-brand-black mt-1 mr-3 flex-shrink-0" />
-                          <span className="text-brand-black">{offering}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div>
-                    <img
-                      src="https://placehold.co/700x450/D4D4D4/0A0A0A"
-                      alt={service.title}
-                      className="w-full"
-                    />
-                  </div>
-                </>
-              ) : (
-                <>
-                  <div className="order-2 md:order-1">
-                    <img
-                      src="https://placehold.co/700x450/D4D4D4/0A0A0A"
-                      alt={service.title}
-                      className="w-full"
-                    />
-                  </div>
-                  <div className="order-1 md:order-2">
-                    <div className="text-8xl font-bold text-brand-silver mb-6">
-                      {service.number}
-                    </div>
-                    <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-6">
-                      {service.title}
-                    </h2>
-                    <p className="text-lg text-brand-silver mb-8 leading-relaxed">
-                      {service.description}
-                    </p>
-                    <ul className="space-y-3">
-                      {service.offerings.map((offering, i) => (
-                        <li key={i} className="flex items-start">
-                          <CheckCircle2 className="w-5 h-5 text-brand-white mt-1 mr-3 flex-shrink-0" />
-                          <span className="text-brand-white">{offering}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </>
-              )}
+            <div className="max-w-4xl mx-auto">
+              <div className="text-6xl md:text-8xl font-bold mb-6" 
+                   style={{ color: idx % 2 === 0 ? '#D4D4D4' : '#707070' }}>
+                {service.number}
+              </div>
+              <h2 className={`text-3xl md:text-5xl font-bold mb-6 ${idx % 2 === 0 ? 'text-brand-black' : 'text-brand-white'}`}>
+                {service.title}
+              </h2>
+              <p className={`text-base md:text-lg mb-8 leading-relaxed ${idx % 2 === 0 ? 'text-brand-silver-dark' : 'text-brand-silver'}`}>
+                {service.description}
+              </p>
+              <ul className="space-y-3">
+                {service.offerings.map((offering, i) => (
+                  <li key={i} className="flex items-start">
+                    <CheckCircle2 className={`w-5 h-5 mt-1 mr-3 flex-shrink-0 ${idx % 2 === 0 ? 'text-brand-black' : 'text-brand-white'}`} />
+                    <span className={idx % 2 === 0 ? 'text-brand-black' : 'text-brand-white'}>{offering}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>

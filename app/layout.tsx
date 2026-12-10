@@ -6,7 +6,7 @@ import Navigation from '@/components/Navigation'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'GHR Ventures',
+  title: 'GHR Group',
   description: 'Building. Managing. Growing.',
 }
 

@@ -9,10 +9,10 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="h-screen flex items-center justify-center bg-brand-black">
         <div className="text-center px-4">
-          <img 
-            src="/ghr-ventures-logo.png"
-            alt="GHR Ventures"
-            className="w-80 md:w-96 mx-auto mb-12"
+          <img
+            src="https://customer-assets-lqy194kg.emergentagent.net/job_ghr-multi-brand/artifacts/5c38c3d14c859720_Gemini_Generated_Image_hzk4oshzk4oshzk4.png"
+            alt="GHR Group"
+            className="w-56 sm:w-72 md:w-96 mx-auto mb-8 md:mb-12"
           />
           <p className="text-2xl md:text-3xl text-brand-silver">
             Building. Managing. Growing.
@@ -83,10 +83,10 @@ export default function HomePage() {
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-8">
-              About GHR Ventures
+              About GHR Group
             </h2>
             <p className="text-lg text-brand-silver-dark leading-relaxed">
-              GHR Ventures is a diversified real estate and construction group committed to delivering exceptional results across multiple sectors. Through our three specialized divisions, we provide comprehensive solutions for building, managing, and investing in real estate. Our integrated approach allows us to serve clients at every stage of the property lifecycle.
+              GHR Group is a diversified real estate and construction group committed to delivering exceptional results across multiple sectors. Through our three specialized divisions, we provide comprehensive solutions for building, managing, and investing in real estate. Our integrated approach allows us to serve clients at every stage of the property lifecycle.
             </p>
           </div>
         </div>

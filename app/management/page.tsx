@@ -10,11 +10,13 @@ export default function ManagementHome() {
       <section className="bg-brand-black py-32 md:py-48">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
-            <img 
-              src="/ghr-management-logo.png"
-              alt="GHR Management"
-              className="w-64 md:w-80 mb-12"
-            />
+            <div className="inline-block bg-white p-8 mb-12">
+              <img 
+                src="/ghr-management-logo.png"
+                alt="GHR Management"
+                className="w-56 md:w-72"
+              />
+            </div>
             <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
               Stress-Free Property Management.
             </h1>

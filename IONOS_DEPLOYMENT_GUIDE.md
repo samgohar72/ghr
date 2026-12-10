@@ -1,4 +1,4 @@
-# GHR Ventures - IONOS Deployment Guide
+# GHR Group - IONOS Deployment Guide
 
 This guide covers multiple methods to deploy your Next.js website to IONOS hosting.
 
@@ -299,7 +299,7 @@ IONOS offers "Deploy Now" for static sites and some frameworks.
 
 ## Recommended Approach
 
-**For GHR Ventures, I recommend:**
+**For GHR Group, I recommend:**
 
 ### If You Want Simplicity:
 → **Option 1 (Static Export)** - Works great since your site is mostly static now with contact info only

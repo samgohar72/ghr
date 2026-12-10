@@ -1,10 +1,10 @@
-# GHR Ventures Multi-Page Website
+# GHR Group Multi-Page Website
 
 A comprehensive multi-page website built with Next.js 14, TypeScript, and Tailwind CSS, featuring a strict monochrome design system (black, white, and silver only).
 
 ## Project Overview
 
-GHR Ventures is a parent brand website showcasing three distinct business divisions:
+GHR Group is a parent brand website showcasing three distinct business divisions:
 - **GHR Construction** - Residential & commercial construction services
 - **GHR Management** - Property management services
 - **GHR Equities** - Real estate investment

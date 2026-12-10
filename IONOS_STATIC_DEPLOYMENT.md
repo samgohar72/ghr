@@ -1,4 +1,4 @@
-# Deploy GHR Ventures to IONOS Shared Hosting - Complete Walkthrough
+# Deploy GHR Group to IONOS Shared Hosting - Complete Walkthrough
 
 This guide will walk you through exporting your Next.js site as static HTML and uploading to IONOS.
 
@@ -654,6 +654,6 @@ Before going live, make sure:
 
 ---
 
-**You're all set! Your GHR Ventures website is now live on IONOS shared hosting! 🎉**
+**You're all set! Your GHR Group website is now live on IONOS shared hosting! 🎉**
 
 **Website**: https://www.ghrgrp.com

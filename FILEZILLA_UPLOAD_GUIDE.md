@@ -362,7 +362,7 @@ Open your browser and test:
 
 1. In FileZilla: **File** → **Site Manager** (or Ctrl+S)
 2. Click **"New Site"**
-3. Name it: "IONOS - GHR Ventures"
+3. Name it: "IONOS - GHR Group"
 4. Enter your FTP details
 5. Click **"Connect"**
 

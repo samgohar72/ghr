@@ -1,4 +1,4 @@
-# Deploy GHR Ventures to Vercel - Complete Guide
+# Deploy GHR Group to Vercel - Complete Guide
 
 ## Why Vercel?
 - ✅ Made by Next.js creators (perfect compatibility)
@@ -419,4 +419,4 @@
 
 ---
 
-**You're all set! Your GHR Ventures website will be live on ghrgrp.com with professional hosting, automatic SSL, and global CDN. 🚀**
+**You're all set! Your GHR Group website will be live on ghrgrp.com with professional hosting, automatic SSL, and global CDN. 🚀**

@@ -53,10 +53,10 @@ export default function Navigation() {
               {isConstruction || isManagement || isEquities ? (
                 '← GHR'
               ) : (
-                <img 
-                  src="/ghr-ventures-logo.png" 
-                  alt="GHR Ventures" 
-                  className="h-10"
+                <img
+                  src="https://customer-assets-lqy194kg.emergentagent.net/job_ghr-multi-brand/artifacts/5c38c3d14c859720_Gemini_Generated_Image_hzk4oshzk4oshzk4.png"
+                  alt="GHR Group"
+                  className="h-14 w-auto"
                 />
               )}
             </Link>
