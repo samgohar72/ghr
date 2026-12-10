@@ -16,7 +16,7 @@ export default function ConstructionHome() {
               className="w-56 sm:w-72 md:w-96 -ml-6 md:-ml-10 mb-8 md:mb-12 animate-logo-fade-in motion-reduce:animate-none"
             />
             <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
-              Construction Built on
+              Built on
               <br />
               Craftsmanship.
             </h1>
