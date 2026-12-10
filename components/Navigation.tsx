@@ -67,7 +67,7 @@ export default function Navigation() {
                 <img
                   src="https://customer-assets-lqy194kg.emergentagent.net/job_ghr-multi-brand/artifacts/5c38c3d14c859720_Gemini_Generated_Image_hzk4oshzk4oshzk4.png"
                   alt="GHR Group"
-                  className="h-14 w-auto"
+                  className="h-14 w-auto drop-shadow-logo-sm"
                 />
               )}
             </Link>
