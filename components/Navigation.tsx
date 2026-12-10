@@ -13,6 +13,12 @@ export default function Navigation() {
   const isManagement = pathname?.startsWith('/management')
   const isEquities = pathname?.startsWith('/equities')
 
+  const divisionLinks = [
+    { href: '/construction', label: 'Construction' },
+    { href: '/management', label: 'Management' },
+    { href: '/equities', label: 'Equities' },
+  ]
+
   const getNavLinks = () => {
     if (isConstruction) {
       return [
@@ -41,11 +47,13 @@ export default function Navigation() {
     }
     return [
       { href: '/', label: 'Home' },
+      ...divisionLinks,
       { href: '/contact', label: 'Contact' },
     ]
   }
 
   const navLinks = getNavLinks()
+  const isDivisionPage = isConstruction || isManagement || isEquities
 
   return (
     <>
@@ -99,8 +107,8 @@ export default function Navigation() {
 
       {/* Mobile Menu Overlay */}
       {mobileMenuOpen && navLinks.length > 0 && (
-        <div className="fixed inset-0 z-40 bg-brand-black md:hidden">
-          <div className="flex flex-col items-center justify-center h-full space-y-8">
+        <div className="fixed inset-0 z-40 bg-brand-black md:hidden overflow-y-auto pt-16">
+          <div className="flex flex-col items-center justify-center min-h-full py-10 space-y-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -115,6 +123,35 @@ export default function Navigation() {
                 {link.label}
               </Link>
             ))}
+
+            {isDivisionPage && (
+              <>
+                <div className="w-16 border-t border-brand-silver-light my-2" />
+                <p className="text-xs uppercase tracking-widest text-brand-silver-dark">GHR Group</p>
+                <Link
+                  href="/"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="text-xl font-medium text-brand-silver hover:text-brand-white transition-colors"
+                >
+                  Group Home
+                </Link>
+                {divisionLinks.map((link) => {
+                  const active = pathname?.startsWith(link.href)
+                  return (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={`text-xl font-medium transition-colors ${
+                        active ? 'text-brand-white' : 'text-brand-silver hover:text-brand-white'
+                      }`}
+                    >
+                      {link.label}
+                    </Link>
+                  )
+                })}
+              </>
+            )}
           </div>
         </div>
       )}
