@@ -16,9 +16,9 @@ export default function ConstructionHome() {
               className="w-56 sm:w-72 md:w-96 -ml-6 md:-ml-10 mb-8 md:mb-12 animate-logo-fade-in motion-reduce:animate-none"
             />
             <h1 className="text-5xl md:text-7xl font-bold text-brand-white mb-6">
-              Quality Construction.
+              Construction Built on
               <br />
-              Professionally Delivered.
+              Craftsmanship and Trust.
             </h1>
             <p className="text-xl md:text-2xl text-brand-silver mb-12">
               Residential and commercial construction services throughout New Jersey, including new construction, renovations and design-build.
@@ -36,7 +36,7 @@ export default function ConstructionHome() {
       {/* Services Snapshot */}
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8 max-w-7xl mx-auto">
             <div className="border-b-2 border-brand-black pb-8">
               <h3 className="text-2xl font-bold text-brand-black mb-3">New Home Construction</h3>
               <p className="text-brand-silver-dark">Custom homes designed around your needs and lifestyle.</p>
@@ -52,6 +52,10 @@ export default function ConstructionHome() {
             <div className="border-b-2 border-brand-black pb-8">
               <h3 className="text-2xl font-bold text-brand-black mb-3">Design-Build</h3>
               <p className="text-brand-silver-dark">Design and construction delivered by one team under a single contract.</p>
+            </div>
+            <div className="border-b-2 border-brand-black pb-8">
+              <h3 className="text-2xl font-bold text-brand-black mb-3">Project Management</h3>
+              <p className="text-brand-silver-dark">Oversight of trades, budget and schedule for owners with existing plans or contractors.</p>
             </div>
           </div>
         </div>
@@ -80,9 +84,9 @@ export default function ConstructionHome() {
             </div>
             <div className="text-center">
               <CheckCircle2 className="w-12 h-12 text-brand-white mx-auto mb-6" />
-              <h3 className="text-2xl font-bold text-brand-white mb-4">Reliable Schedules</h3>
+              <h3 className="text-2xl font-bold text-brand-white mb-4">Transparent Pricing</h3>
               <p className="text-brand-silver">
-                Realistic timelines established at the outset, with prompt communication if anything changes.
+                Clear scopes and itemized estimates, so you know what to expect before work begins.
               </p>
             </div>
           </div>
