@@ -32,10 +32,10 @@ export default function HomePage() {
                   GHR Construction
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  New homes, commercial buildings and renovations across New Jersey.
+                  Residential and commercial construction, renovations and design-build services across New Jersey.
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Visit</span>
+                  <span className="mr-2">Explore</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -49,10 +49,10 @@ export default function HomePage() {
                   GHR Management
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  Day-to-day management for property owners, and a responsive landlord for tenants.
+                  Full-service property management for owners, with responsive support for tenants.
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Visit</span>
+                  <span className="mr-2">Explore</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -66,10 +66,10 @@ export default function HomePage() {
                   GHR Equities
                 </h2>
                 <p className="text-xl text-brand-silver-dark mb-8">
-                  We buy and improve commercial and multi-family property. Have one to show us?
+                  Acquisition and repositioning of commercial and multi-family property in New Jersey.
                 </p>
                 <div className="flex items-center text-brand-black font-medium group-hover:translate-x-2 transition-transform">
-                  <span className="mr-2">Visit</span>
+                  <span className="mr-2">Explore</span>
                   <ArrowRight className="w-5 h-5" />
                 </div>
               </div>
@@ -86,7 +86,7 @@ export default function HomePage() {
               About GHR Group
             </h2>
             <p className="text-lg text-brand-silver-dark leading-relaxed">
-              GHR Group is a New Jersey real estate and construction company with three arms: we build, we manage, and we invest. Keeping all three under one roof means a property can move from the first plans to long-term ownership without being handed off to strangers along the way.
+              GHR Group is a New Jersey real estate and construction company with three divisions: construction, property management and real estate investment. Operating all three together allows a property to move from planning and construction through management and long-term ownership with a single, accountable team.
             </p>
           </div>
         </div>
@@ -96,30 +96,30 @@ export default function HomePage() {
       <section className="bg-brand-black py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-4 text-center">
-            Where would you like to start?
+            How Can We Help?
           </h2>
           <p className="text-xl text-brand-silver mb-16 text-center max-w-2xl mx-auto">
-            Pick the one that sounds like you, and we&apos;ll take it from there.
+            Select the area that best matches your needs and we will direct you to the right team.
           </p>
           <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {[
               {
-                prompt: 'I want to build or renovate',
-                detail: 'Tell us about the project and the property.',
+                prompt: 'Construction & Renovation',
+                detail: 'Tell us about your project and property.',
                 href: '/construction/contact',
-                cta: 'Talk to Construction',
+                cta: 'Contact Construction',
               },
               {
-                prompt: 'I need a property managed',
-                detail: 'Tell us what you own and what you want from it.',
+                prompt: 'Property Management',
+                detail: 'Tell us about your property and your objectives.',
                 href: '/management/contact',
-                cta: 'Talk to Management',
+                cta: 'Contact Management',
               },
               {
-                prompt: 'I have a deal to show you',
-                detail: 'Send the address and the basics. We keep it confidential.',
+                prompt: 'Acquisitions',
+                detail: 'Submit a property for our consideration. All submissions are kept confidential.',
                 href: '/equities/submit',
-                cta: 'Talk to Equities',
+                cta: 'Contact Equities',
               },
             ].map((item) => (
               <Link

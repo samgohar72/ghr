@@ -9,19 +9,19 @@ export default function AboutPage() {
       name: 'GHR Construction',
       href: '/construction',
       description:
-        'New homes, commercial buildings and renovations across New Jersey, plus design-build and project management.',
+        'Residential and commercial construction, renovations, design-build and project management across New Jersey.',
     },
     {
       name: 'GHR Management',
       href: '/management',
       description:
-        'Day-to-day management for property owners, and a landlord that picks up the phone for tenants.',
+        'Full-service property management for owners, with responsive support for tenants.',
     },
     {
       name: 'GHR Equities',
       href: '/equities',
       description:
-        'We buy and improve commercial and multi-family property in New Jersey, and we’re open to deals.',
+        'Acquisition and repositioning of commercial and multi-family property in New Jersey.',
     },
   ]
 
@@ -50,13 +50,13 @@ export default function AboutPage() {
             </div>
             <div className="space-y-6 text-lg text-brand-silver-dark leading-relaxed">
               <p>
-                GHR Group is a New Jersey real estate and construction company with three arms: we build, we manage, and we invest.
+                GHR Group is a New Jersey real estate and construction company with three divisions: construction, property management and real estate investment.
               </p>
               <p>
-                Keeping all three under one roof means a property can go from the first plans to long-term ownership without being passed from one company to the next. Whether you're building, renting or investing, you're talking to the same people.
+                Operating all three divisions together allows a property to move from planning and construction through management and long-term ownership with one accountable team. Whether you are building, renting or investing, you work directly with the same people.
               </p>
               <p>
-                Across all three, we try to work the same way: say what we mean, do careful work, and stay in touch long after the job is done.
+                Across every division we hold to the same standards: clear communication, careful workmanship and lasting client relationships.
               </p>
             </div>
           </div>
@@ -67,7 +67,7 @@ export default function AboutPage() {
       <section className="bg-brand-black py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-16 text-center">
-            The Three Companies
+            Our Divisions
           </h2>
           <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {divisions.map((d) => (
@@ -104,7 +104,7 @@ export default function AboutPage() {
               <h3 className="text-2xl font-bold text-brand-black mb-2">Sam Gohar</h3>
               <p className="text-brand-silver-dark mb-4">Founder & President</p>
               <p className="text-brand-silver-dark leading-relaxed">
-                Sam runs GHR Group and is usually the person you'll speak with, whether the conversation is about a build, a building or a deal.
+                Sam leads GHR Group and its three divisions, and is the primary point of contact for construction, property management and investment inquiries.
               </p>
             </div>
           </div>

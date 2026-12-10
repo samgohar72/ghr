@@ -12,7 +12,7 @@ export default function ManagementContact() {
             Contact Us
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Tell us about your property, or ask us anything about renting with us.
+            Contact us about property management or renting with GHR Management.
           </p>
         </div>
       </section>
@@ -21,8 +21,8 @@ export default function ManagementContact() {
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-brand-black mb-2">Write to Us</h2>
-            <p className="text-brand-silver-dark mb-8">Leave your details and a few lines about what you need. We'll reply as soon as we can.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-brand-black mb-2">Send Us a Message</h2>
+            <p className="text-brand-silver-dark mb-8">Please share a few details and we will respond promptly.</p>
             <ContactForm division="management" />
           </div>
         </div>

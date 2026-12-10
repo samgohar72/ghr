@@ -10,7 +10,7 @@ export default function EquitiesSubmit() {
             Submit a Deal
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Tell us about the property. A short call or email is a fine place to start.
+            Share the details of your investment opportunity.
           </p>
         </div>
       </section>
@@ -42,9 +42,9 @@ export default function EquitiesSubmit() {
 
             {/* Note about deal submissions */}
             <div className="mt-16 p-8 border border-brand-silver-light">
-              <h3 className="text-2xl font-bold text-brand-black mb-4">Sending Us a Deal</h3>
+              <h3 className="text-2xl font-bold text-brand-black mb-4">Property Submissions</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                Call or email us with the address, the asking price and anything you know about the property. We'll read it, keep it confidential and get back to you.
+                Please contact us by phone or email with the property address, asking price and any relevant details. All submissions are reviewed personally and kept confidential.
               </p>
             </div>
           </div>

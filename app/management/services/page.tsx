@@ -4,19 +4,19 @@ export default function ManagementServices() {
   const services = [
     {
       title: 'Residential Management',
-      description: 'For single-family homes, condos and small multi-family buildings. We find the tenants, collect the rent and deal with the repairs, so you don’t have to.',
+      description: 'Management for single-family homes, condominiums and small multi-family properties, from tenant placement through ongoing maintenance.',
       features: [
         'Tenant screening and placement',
         'Lease preparation and renewal',
         'Rent collection and accounting',
         'Property inspections',
         'Maintenance coordination',
-        'Support for tenants when they need it',
+        'Responsive tenant support',
       ],
     },
     {
       title: 'Commercial Management',
-      description: 'For retail, office and mixed-use buildings. The goal is simple: keep the space full, keep the tenants happy and protect what the building is worth.',
+      description: 'Management for retail, office and mixed-use properties, focused on occupancy, tenant retention and long-term asset value.',
       features: [
         'Tenant acquisition and retention',
         'Commercial lease administration',
@@ -28,10 +28,10 @@ export default function ManagementServices() {
     },
     {
       title: 'Short-Term / Vacation Rental',
-      description: 'Short-term rentals run on good reviews and quick turnarounds. We handle the bookings, the guests and the cleaning schedule.',
+      description: 'Management for short-term and vacation rentals, including bookings, guest communication and turnover coordination.',
       features: [
         'Listing optimization',
-        'Pricing that follows demand',
+        'Dynamic pricing strategy',
         'Guest communication',
         'Turnover and cleaning coordination',
         'Review management',
@@ -40,7 +40,7 @@ export default function ManagementServices() {
     },
     {
       title: 'HOA Management',
-      description: 'Support for the boards of residential communities, condominiums and mixed-use developments, from the budget to the board meeting.',
+      description: 'Association management for residential communities, condominiums and mixed-use developments, from budgeting to board administration.',
       features: [
         'Board meeting coordination',
         'Budget preparation and management',
@@ -61,7 +61,7 @@ export default function ManagementServices() {
             Management Services
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            Management for homes, commercial buildings, short-term rentals and associations.
+            Property management services for every type of investment.
           </p>
         </div>
       </section>

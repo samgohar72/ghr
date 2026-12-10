@@ -9,7 +9,7 @@ export default function EquitiesCriteria() {
             Investment Criteria
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            What fits, what doesn't, and what we'd rather not waste your time on.
+            The properties we pursue, and those outside our focus.
           </p>
         </div>
       </section>
@@ -21,15 +21,15 @@ export default function EquitiesCriteria() {
             <div className="grid md:grid-cols-3 gap-8 mb-20">
               <div className="border-l-4 border-brand-black pl-6">
                 <h3 className="text-2xl font-bold text-brand-black mb-3">Multifamily</h3>
-                <p className="text-brand-silver-dark">10+ units, Class B/C properties with room to improve</p>
+                <p className="text-brand-silver-dark">10+ units, Class B/C properties with upside potential</p>
               </div>
               <div className="border-l-4 border-brand-black pl-6">
                 <h3 className="text-2xl font-bold text-brand-black mb-3">Retail</h3>
-                <p className="text-brand-silver-dark">Anchored centers and strip malls in busy areas</p>
+                <p className="text-brand-silver-dark">Anchored centers and strip centers in high-traffic areas</p>
               </div>
               <div className="border-l-4 border-brand-black pl-6">
                 <h3 className="text-2xl font-bold text-brand-black mb-3">Mixed-Use</h3>
-                <p className="text-brand-silver-dark">Residential and commercial under one roof, in town centers</p>
+                <p className="text-brand-silver-dark">Residential and commercial uses combined, in established town centers</p>
               </div>
             </div>
 
@@ -73,7 +73,7 @@ export default function EquitiesCriteria() {
                 <ul className="space-y-4 text-brand-silver">
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-white flex-shrink-0"></span>
-                    <span>Solid bones and a clear way to add value</span>
+                    <span>Sound fundamentals and a clear path to add value</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-white flex-shrink-0"></span>
@@ -85,15 +85,15 @@ export default function EquitiesCriteria() {
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-white flex-shrink-0"></span>
-                    <span>Stable or up-and-coming markets</span>
+                    <span>Stable or emerging markets</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-white flex-shrink-0"></span>
-                    <span>Operations we know how to improve</span>
+                    <span>Opportunities for operational improvement</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-white flex-shrink-0"></span>
-                    <span>Struggling properties that can be turned around</span>
+                    <span>Distressed assets with turnaround potential</span>
                   </li>
                 </ul>
               </div>
@@ -102,11 +102,11 @@ export default function EquitiesCriteria() {
                 <ul className="space-y-4 text-brand-silver">
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
-                    <span>Fully stabilized properties with little room to grow</span>
+                    <span>Fully stabilized assets with limited upside</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
-                    <span>Major structural problems</span>
+                    <span>Significant structural deficiencies</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
@@ -114,15 +114,15 @@ export default function EquitiesCriteria() {
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
-                    <span>Serious environmental issues</span>
+                    <span>Significant environmental issues</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
-                    <span>Anything outside New Jersey</span>
+                    <span>Properties outside New Jersey</span>
                   </li>
                   <li className="flex items-start">
                     <span className="mr-3 mt-1.5 w-2 h-2 bg-brand-silver flex-shrink-0"></span>
-                    <span>Asking prices that don't match reality</span>
+                    <span>Pricing that does not reflect market conditions</span>
                   </li>
                 </ul>
               </div>

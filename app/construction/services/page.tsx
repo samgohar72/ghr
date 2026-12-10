@@ -7,19 +7,19 @@ export default function ConstructionServices() {
     {
       number: '01',
       title: 'Residential Construction',
-      description: 'We build custom homes around the way you live. From the first sketch to the final walkthrough, one team stays with your project and answers your calls.',
+      description: 'We build custom homes tailored to each client’s needs and lifestyle. From initial design through final walkthrough, a dedicated team manages every phase of the project.',
       offerings: [
         'Custom new home construction',
         'Single-family and multi-family homes',
         'Foundation to finish carpentry',
         'Energy-efficient building methods',
-        'Good materials and careful craftsmanship',
+        'Quality materials and skilled craftsmanship',
       ],
     },
     {
       number: '02',
       title: 'Commercial Construction',
-      description: 'Commercial work lives and dies by the schedule and the budget, so we plan around both from day one. We build spaces that work for the business that will use them.',
+      description: 'Commercial projects depend on disciplined scheduling and budget control. We plan around both from the outset and build spaces that serve the businesses that occupy them.',
       offerings: [
         'Office buildings and retail spaces',
         'Multi-tenant commercial properties',
@@ -31,7 +31,7 @@ export default function ConstructionServices() {
     {
       number: '03',
       title: 'Renovations & Remodeling',
-      description: 'Whether it\'s one room or the whole house, we\'ll tell you honestly what the work involves, what it will cost, and how long you\'ll be living around it.',
+      description: 'From a single room to a whole-house renovation, we provide clear scopes, transparent pricing and realistic timelines.',
       offerings: [
         'Kitchen and bathroom remodels',
         'Basement finishing',
@@ -43,25 +43,25 @@ export default function ConstructionServices() {
     {
       number: '04',
       title: 'Design-Build Projects',
-      description: 'Design and construction under one roof. You deal with one team and one contract, and the people drawing the plans are in the same conversation as the people building them.',
+      description: 'An integrated approach that combines design and construction under one contract, improving coordination, cost control and speed of delivery.',
       offerings: [
         'Collaborative design process',
-        'Value engineering to keep costs in check',
-        'One team accountable for the result',
+        'Value engineering',
+        'Single point of accountability',
         'Faster project delivery',
-        'Clear, itemized costs',
+        'Transparent cost reporting',
       ],
     },
     {
       number: '05',
       title: 'Project Management',
-      description: 'If you already have plans or a contractor, we can run the project for you. We coordinate the trades, watch the budget and the schedule, and give you one person to call.',
+      description: 'For owners with existing plans or contractors, we provide project management: coordinating trades, controlling budget and schedule, and serving as your single point of contact.',
       offerings: [
         'Owner\'s representation',
         'Budgeting, scheduling, and cost control',
         'Contractor and subcontractor coordination',
         'Permitting and inspection oversight',
-        'Regular progress updates and site visits',
+        'Regular progress reporting and site oversight',
       ],
     },
   ]
@@ -75,7 +75,7 @@ export default function ConstructionServices() {
             Our Services
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            What we build, and how we work.
+            Construction services for residential and commercial clients.
           </p>
         </div>
       </section>

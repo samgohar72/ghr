@@ -10,23 +10,23 @@ export default function ManagementTenants() {
   const faqs = [
     {
       question: 'How do I apply for a rental?',
-      answer: 'Contact us about the property you’re interested in. We’ll walk you through the application and the paperwork we need.'
+      answer: 'Contact us about the property you are interested in, and we will guide you through the application and required documents.'
     },
     {
       question: 'What are the screening criteria?',
-      answer: 'We look at your credit history, your income (generally around three times the monthly rent), your rental history and your employment, and we run a background check.'
+      answer: 'We review credit history, income (generally three times the monthly rent), rental history and employment, and conduct a background check.'
     },
     {
       question: 'How do I pay rent?',
-      answer: 'We’ll go over exactly how rent is paid when you sign your lease, so you know where to send it every month.'
+      answer: 'Payment instructions are provided at lease signing.'
     },
     {
       question: 'How do I submit a maintenance request?',
-      answer: 'Call or email us. For emergencies like flooding, no heat or a gas leak, call (732) 740-3742 right away.'
+      answer: 'Please call or email us. For emergencies such as flooding, loss of heat or a gas leak, call (732) 740-3742 immediately.'
     },
     {
       question: 'Can I have pets?',
-      answer: 'It depends on the property. Some allow pets, sometimes with an added deposit or monthly fee. Ask us about the specific home.'
+      answer: 'Pet policies vary by property. Some properties permit pets with an additional deposit or monthly fee. Please ask about the specific home.'
     },
   ]
 
@@ -38,7 +38,7 @@ export default function ManagementTenants() {
             Tenant Information
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            What to know before you rent from us, and who to call once you have.
+            Information for prospective and current tenants of GHR Management.
           </p>
         </div>
       </section>
@@ -54,21 +54,21 @@ export default function ManagementTenants() {
                 <div className="text-5xl font-bold text-brand-silver-light mb-4">01</div>
                 <h3 className="text-xl font-bold text-brand-black mb-3">Find Your Home</h3>
                 <p className="text-brand-silver-dark">
-                  Ask us what's available and set up a time to see it.
+                  Contact us about available properties and schedule a viewing.
                 </p>
               </div>
               <div>
                 <div className="text-5xl font-bold text-brand-silver-light mb-4">02</div>
                 <h3 className="text-xl font-bold text-brand-black mb-3">Submit Application</h3>
                 <p className="text-brand-silver-dark">
-                  Fill out the application and send in the paperwork we ask for.
+                  Complete the application and provide the required documentation.
                 </p>
               </div>
               <div>
                 <div className="text-5xl font-bold text-brand-silver-light mb-4">03</div>
                 <h3 className="text-xl font-bold text-brand-black mb-3">Move In</h3>
                 <p className="text-brand-silver-dark">
-                  Once you're approved, you sign the lease and get your keys.
+                  Once you're Once approved, sign the lease and receive your keys.
                 </p>
               </div>
             </div>
@@ -83,7 +83,7 @@ export default function ManagementTenants() {
                   <strong className="text-brand-black">Credit:</strong> We review your credit history
                 </p>
                 <p>
-                  <strong className="text-brand-black">Rental History:</strong> Good references from previous landlords
+                  <strong className="text-brand-black">Rental History:</strong> Positive references from previous landlords
                 </p>
                 <p>
                   <strong className="text-brand-black">Background:</strong> Clear criminal background check
@@ -104,13 +104,13 @@ export default function ManagementTenants() {
               Maintenance Requests
             </h2>
             <p className="text-xl text-brand-silver mb-12">
-              If something breaks, tell us. We'd rather fix it early.
+              We are committed to maintaining your home and responding promptly to any issue.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="border border-brand-silver-light p-8">
                 <h3 className="text-2xl font-bold text-brand-white mb-4">Regular Maintenance</h3>
                 <p className="text-brand-silver mb-4">
-                  For anything that isn't an emergency, call or email us and we'll get a repair scheduled.
+                  For non-emergency issues, please call or email us and we will schedule the repair.
                 </p>
                 <p className="text-brand-silver-dark text-sm">
                   Examples: Leaky faucet, broken appliance, cracked window
@@ -119,7 +119,7 @@ export default function ManagementTenants() {
               <div className="border border-brand-silver-light p-8">
                 <h3 className="text-2xl font-bold text-brand-white mb-4">Emergency Maintenance</h3>
                 <p className="text-brand-silver mb-4">
-                  For emergencies, call (732) 740-3742 right away.
+                  For emergencies, please call (732) 740-3742 immediately.
                 </p>
                 <p className="text-brand-silver-dark text-sm">
                   Examples: No heat in winter, flooding, gas leak, lockout
@@ -163,16 +163,16 @@ export default function ManagementTenants() {
       <section className="bg-brand-black py-20 md:py-32">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-white mb-6">
-            Ready to apply?
+            Ready to Apply?
           </h2>
           <p className="text-xl text-brand-silver mb-12 max-w-2xl mx-auto">
-            Call or write to us and we'll take it from there.
+            Contact us to begin the application process or to ask any questions.
           </p>
           <Link
             href="/management/contact"
             className="inline-block px-8 py-4 bg-brand-white text-brand-black font-medium border-2 border-brand-white hover:bg-brand-black hover:text-brand-white transition-colors"
           >
-            Get in Touch
+            Contact Us
           </Link>
         </div>
       </section>

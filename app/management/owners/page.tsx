@@ -9,23 +9,23 @@ export default function ManagementOwners() {
   const faqs = [
     {
       question: 'What are your management fees?',
-      answer: 'It depends on the type of property and what you want us to handle. We’ll give you a price in writing before you commit, so there’s nothing hiding in the fine print.'
+      answer: 'Fees depend on the property type and the scope of services required. We provide a written proposal with transparent pricing before any agreement is signed.'
     },
     {
       question: 'How do you screen tenants?',
-      answer: 'We check credit, employment, rental history and criminal background, and we call previous landlords.'
+      answer: 'We verify credit history, employment and rental history, conduct a criminal background check, and contact prior landlords.'
     },
     {
       question: 'When do I receive my rental income?',
-      answer: 'Once rent comes in and expenses are paid, the balance goes to you each month. We’ll confirm the exact schedule when we set up your account.'
+      answer: 'Owner distributions are made monthly after rent is collected and expenses are paid. The exact schedule is confirmed when your account is established.'
     },
     {
       question: 'Can I still access my property?',
-      answer: 'Yes. It’s your property. Because tenants live there, we give them proper notice first, and we’ll help arrange it.'
+      answer: 'Yes. As the owner, you may access your property with proper notice to tenants, and we will help coordinate the visit.'
     },
     {
       question: 'What happens if a tenant doesn’t pay rent?',
-      answer: 'We follow up quickly, put things in writing and work with the tenant first. If it comes to formal action, we handle the process for you.'
+      answer: 'We follow up promptly, document all communication and work with the tenant to resolve the matter. If formal action is required, we manage the legal process on your behalf.'
     },
   ]
 
@@ -38,7 +38,7 @@ export default function ManagementOwners() {
             For Property Owners
           </h1>
           <p className="text-xl text-brand-silver max-w-3xl">
-            What you can expect from us as the owner.
+            What property owners can expect from GHR Management.
           </p>
         </div>
       </section>
@@ -47,31 +47,31 @@ export default function ManagementOwners() {
       <section className="bg-brand-white py-20 md:py-32">
         <div className="container mx-auto px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-brand-black mb-16 text-center">
-            What You'll Get
+            Owner Services
           </h2>
           <div className="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
             <div className="border-l-4 border-brand-black pl-8">
               <h3 className="text-2xl font-bold text-brand-black mb-4">Clear Reporting</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                You can see how each property is doing: what's occupied, what came in and what went out.
+                Regular visibility into the performance of each property, including occupancy, income and expenses.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
               <h3 className="text-2xl font-bold text-brand-black mb-4">Maintenance Updates</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                You'll know what needs fixing, who is handling it and what it cost. No surprises on the statement.
+                Clear communication on maintenance items, including the work required, the vendor assigned and the associated cost.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
               <h3 className="text-2xl font-bold text-brand-black mb-4">Monthly Statements</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                A monthly statement for each property showing income, expenses and what's left over.
+                A monthly statement for each property detailing income, expenses and net cash flow.
               </p>
             </div>
             <div className="border-l-4 border-brand-black pl-8">
               <h3 className="text-2xl font-bold text-brand-black mb-4">Year-End Paperwork</h3>
               <p className="text-brand-silver-dark leading-relaxed">
-                Everything your accountant will ask for at tax time, gathered in one place.
+                Complete year-end documentation to support tax preparation.
               </p>
             </div>
           </div>
